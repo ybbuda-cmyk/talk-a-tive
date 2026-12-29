@@ -9,6 +9,8 @@
 # Build and test output
 frontend/build/
 **/coverage/
+*.tar
+minikube-backup/
 
 # Package manager logs
 npm-debug.log*
